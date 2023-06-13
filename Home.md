@@ -1,1 +1,1 @@
-Welcome to the GlassesUSAclone wiki!
+Welcome to the Tryglasses wiki!
