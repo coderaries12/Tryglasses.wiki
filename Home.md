@@ -3,7 +3,7 @@ User Stories:
 1. Reviews(Full CRUD)
 2. Shopping cart(Full CRUD)
 3. Favorites
-4. Categories
+4. Order
 5. Search(bonus)
 6. Live Try-on(bonus)
 
