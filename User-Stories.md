@@ -71,6 +71,25 @@
 * **Delete product from shopping cart** :
      * From my cart page, I should be able to remove products from my shopping cart.
 
+## Order
+
+### As a User I want to:
+
+* **Place Order** :
+    * As a registered user, I should be able to fill the order form with shipping details.
+        	
+* **Review Order** :
+     * From my order review page, I should be able to review the order placed with cart items in order with quantity and price details.
+
+* **Edit/Update order** :
+     * From my review order page, I should be able to edit the shipping address of order form.
+
+* **Delete order from purchase history** :
+     * From my purchase history page, I should be able to delete the order from user purchase history if order delivery status is preparing.
+
+* **Purchase history** :
+     * From my purchase history page, I should be able to see all the orders placed by logged-in user.
+
 
 ## Favorite Page
 
