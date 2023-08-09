@@ -1,1 +1,2 @@
-<img width="1169" alt="Screenshot 2023-06-13 at 8 19 30 AM" src="https://github.com/coderaries12/GlassesUSAclone/assets/30429957/dd152824-e199-4639-838b-1578be11ad73">
+
+<img width="1470" alt="Screenshot 2023-08-09 at 4 15 10 PM" src="https://github.com/coderaries12/GlassesUSAclone/assets/30429957/8a80ea95-1a2a-4e39-bc38-5a4fe756ff81">
